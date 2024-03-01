@@ -22,6 +22,6 @@ Om de basis te leggen voor onze samenwerking hebben wij een teamcanvas gemaakt. 
 <img width="700" alt="Schermafbeelding 2024-03-01 om 02 31 53" src="https://github.com/Naddybs/connect-your-tribe-squad-page/assets/144009698/b40fec18-d6b9-47a0-9c9f-83a5e30c97f9">
 
 
-
+<img width="908" alt="Schermafbeelding 2024-03-01 om 02 38 34" src="https://github.com/Naddybs/connect-your-tribe-squad-page/assets/144009698/0e961106-9052-4d0b-a272-fd3e26e548a5">
 
 
