@@ -1,4 +1,4 @@
-
+## Index.js gegevens weergeven
 
 ```HTML
 <section class="squad">
@@ -28,4 +28,21 @@ een array is een soort container waarin je meerdere dingen kunt opslaan. Hierin 
  
 ***
 
+## Index.js comment section
 
+```HTML <section class="comment-section">
+    <h2>Bee kind & leave a comment 🐝</h2>
+      <form method="POST" action="/">
+        <textarea id="comment" name="bericht" required placeholder="plaats een opmerking"></textarea>
+        <button type="submit">Submit message</button>
+      </form> 
+
+  <ul class="messageboard">
+    <h3>Messages</h3>
+        <% messages.forEach(message => { %>
+        <li><%= message %></li>
+         <% console.log('Displayed message:', message); %>
+        <% }) %>
+  </ul>
+</section>
+```
