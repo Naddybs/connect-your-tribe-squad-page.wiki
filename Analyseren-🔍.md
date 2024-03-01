@@ -16,7 +16,10 @@ _Een API dient als een tussenpersoon waarmee programmas met elkaar kunnen commun
 ***
 
 ### Samenwerking
-Wij zijn begonnen met het creëeren van een projectboard om de taken en doelen van het project te organiseren. We hebben standups gehouden om de progressie te bespreken, problemen op te lossen en nieuwe ideeën te genereren. Dit zorgde voor een basis van een goede samenwerking en duidelijk overzicht.
+Om de basis te leggen voor onze samenwerking hebben wij een teamcanvas gemaakt. Hierin staan al onze doelen en kwaliteiten in om zo een goed overzicht te krijgen van hoe we dit moesten aanpakken. Vervolgens zijn we begonnen met het creëeren van een projectboard om de taken en doelen van het project te organiseren. We hebben standups gehouden om de progressie te bespreken, problemen op te lossen en nieuwe ideeën te genereren. 
+
+
+<img width="700" alt="Schermafbeelding 2024-03-01 om 02 31 53" src="https://github.com/Naddybs/connect-your-tribe-squad-page/assets/144009698/b40fec18-d6b9-47a0-9c9f-83a5e30c97f9">
 
 
 
