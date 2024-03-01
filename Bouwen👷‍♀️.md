@@ -50,3 +50,10 @@ een array is een soort container waarin je meerdere dingen kunt opslaan. Hierin 
 -  ```<textarea id="comment" name="bericht" required placeholder="plaats een opmerking"></textarea> ```: Dit is een tekstvlak waarin gebruikers hun opmerking kunnen schrijven. Met id en name zorg je voor identificatie en requierd zorgt ervoor dat gebruikers iets moeten invullen voordat ze het form verzenden.
 - ``` <button type="submit">Submit message</button>```: Dit is een knop waarmee gebruikers het formulierkunnen verzenden.
 
+- ``` <% messages.forEach(message => { %>```: Dit is een loop dat door elk element in de messages array loopt.
+- ``` <li><%= message %></li>```: Binnen de loop wordt dit stukje htmk gegenereerd voor elke message in de messages array. Het wordt weergegeven als list item.
+
+Kortom, met deze code wordt een lijst gecreëerd van berichten binnen een ul. Voor elk bericht in de messages array wordt een list item gemaakt en wordt het bericht weergegeven. Ik heb ook een console log gemaakt om de weergegeven berichten te volgen. Dit was handig tijdens het debuggen. Ik had namelijk het probleem dat mijn berichten niet werden weergegeven maar er werden wel list items aangemaakt.
+
+
+
