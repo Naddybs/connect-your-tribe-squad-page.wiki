@@ -12,9 +12,9 @@
     </ul> 
 </section>
 ```
-- <% persons.forEach(person => { %> : Dit is een ejs opdracht die een loop start die door elke persoon in de 'persons' array gaat.
-- a href="./person/<%= person.id %>" : Dit is een link naar een detailpagina voor elke persoon met behulp van de id van die persoon.
-- img src="<%= person.avatar %>" onerror="this.onerror=null; this.src='../assets/placeholder.jpg'"> : Hier wordt de avatar van de persoon weergegeven. Als de avatar niet kan worden geladen, wordt een standaard vervangende afbeelding gebruikt.
+- ```<% persons.forEach(person => { %> ```: Dit is een ejs opdracht die een loop start die door elke persoon in de 'persons' array gaat.
+- ```a href="./person/<%= person.id %>" ```: Dit is een link naar een detailpagina voor elke persoon met behulp van de id van die persoon.
+- ```img src="<%= person.avatar %>" onerror="this.onerror=null; this.src='../assets/placeholder.jpg'"> ```: Hier wordt de avatar van de persoon weergegeven. Als de avatar niet kan worden geladen, wordt een standaard vervangende afbeelding gebruikt.
 
 Kortom deze code maakt dus een lijst van teamleden (persons) met hun avatars en een link naar een detailpagina voor elke persoon.
 
