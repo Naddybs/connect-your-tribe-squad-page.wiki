@@ -47,3 +47,6 @@ een array is een soort container waarin je meerdere dingen kunt opslaan. Hierin 
 </section>
 ```
 - ```  <form method="POST" action="/"> ```: Hier maak ik een formulier. Het attribuut "method" geeft aan dat er gegevens worden verzonden met een POST request. Het attribuut action specificeert de route op de server waarnaar het formulier de gegevens zal verzenden.
+-  ```<textarea id="comment" name="bericht" required placeholder="plaats een opmerking"></textarea> ```: Dit is een tekstvlak waarin gebruikers hun opmerking kunnen schrijven. Met id en name zorg je voor identificatie en requierd zorgt ervoor dat gebruikers iets moeten invullen voordat ze het form verzenden.
+- ``` <button type="submit">Submit message</button>```: Dit is een knop waarmee gebruikers het formulierkunnen verzenden.
+
