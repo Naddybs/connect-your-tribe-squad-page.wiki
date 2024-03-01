@@ -18,5 +18,11 @@
 
 Kortom deze code maakt dus een lijst van teamleden (persons) met hun avatars en een link naar een detailpagina voor elke persoon.
 
+Wat is een loop?
+Een loop is een herhaald proces. Het wordt gebruikt om bepaalde code herhaaldelijk uit te voeren. Er zijn verschillende soorten loops, for, while, do while. In mijn code heb ik een loop gebruikt die door de array persons gaat. Er is een lijst met personen in een squad, deze loop helpt dan om voor elk persoon dezelfde opmaak te herhalen. Zo hoef je niet handmatig code te herhalen.
 
+Wat is een array?
+een array is een soort container waarin je meerdere dingen kunt opslaan. Hierin kan je verschillende informatie bewaren. Zo kan je gegevens makkelijker organiseren.
+
+ 
 
